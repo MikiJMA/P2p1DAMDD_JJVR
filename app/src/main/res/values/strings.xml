@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">P2p1DAMDD_JJVR</string>
+    <string name="p1t1">Convierte Datos</string>
+    <string name="p1blnombre">Nombre:</string>
+    <string name="p1h1">Nombre</string>
+    <string name="p1blcorreo">Correo:</string>
+    <string name="p1bledad">Edad:</string>
+    <string name="p1h2">Edad</string>
+    <string name="p1h3">Correo</string>
+    <string name="p1btn1">Nuevo</string>
+    <string name="p1btn2">Guardar</string>
+    <string name="p1btn3">Editar</string>
+    <string name="p1btn4">Eliminar</string>
+</resources>
